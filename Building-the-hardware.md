@@ -8,9 +8,9 @@ Parts
 Some plastic bits and pieces, wires, solder etc.
 
 Cut the lunchbox to fit the hand controller
-![](http://postimg.org/image/apa6fwrdx/)
+![](http://s10.postimg.org/besys9rxl/Screen_Shot_2015_10_09_at_22_05_09.png)
 
 On the lid of the lunchbox, attach the servos, arduino and relay. The servo over the menu button is controlled by pin2. The servo over the enter button is controller by pin 4. The power relay is controlled by pin 6.
-![](http://postimg.org/image/hrx48fqin/)
+![](http://s27.postimg.org/50iy1xgqr/Screen_Shot_2015_10_09_at_22_05_19.png)
 
 
